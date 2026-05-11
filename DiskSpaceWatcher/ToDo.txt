@@ -1,0 +1,5 @@
+﻿- Break out settings into a separate class and integrate configuration into it
+- Bind settings dialog to the settings class
+- Test different sound and image formats
+- Implement alert dialog with button to silent alarm
+- 
